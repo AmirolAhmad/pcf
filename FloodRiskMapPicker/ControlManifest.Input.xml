@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="ABMB" constructor="FloodRiskMapPickerV2" version="1.0.2" display-name-key="FloodRiskMapPicker" description-key="FloodRiskMapPicker description" control-type="virtual" >
+    <property name="GoogleApiKey" display-name-key="GoogleApiKey" of-type="SingleLine.Text" usage="input" required="true" />
+    <property name="ProxyApiUrl" display-name-key="ProxyApiUrl" of-type="SingleLine.Text" usage="input" required="true" />
+
+    <property name="Latitude" display-name-key="Latitude" of-type="FP" usage="bound" required="false" />
+    <property name="Longitude" display-name-key="Longitude" of-type="FP" usage="bound" required="false" />
+    <property name="FormattedAddress" display-name-key="FormattedAddress" of-type="SingleLine.Text" usage="bound" required="false" />
+
+    <property name="FloodsScore" display-name-key="FloodsScore" of-type="FP" usage="bound" required="false" />
+    <property name="FloodsRiskLevel" display-name-key="FloodsRiskLevel" of-type="SingleLine.Text" usage="bound" required="false" />
+    <property name="FloodsAdrStdDev" display-name-key="FloodsAdrStdDev" of-type="FP" usage="bound" required="false" />
+    <property name="MoodysStatus" display-name-key="MoodysStatus" of-type="SingleLine.Text" usage="bound" required="false" />
+
+    <external-service-usage enabled="true">
+      <domain>maps.googleapis.com</domain>
+      <domain>maps.gstatic.com</domain>
+      <domain>api-uatcrms.alliancebg.com</domain>
+    </external-service-usage>
+
+    <resources>
+      <code path="index.ts" order="1"/>
+      <platform-library name="react" version="16.14.0" />
+    </resources>
+    
+  </control>
+</manifest>
